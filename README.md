@@ -15,9 +15,9 @@ Manifiestos de despliegue de la plataforma de servicios sobre Kubernetes: red, b
 - **Apache NiFi** — ingesta y procesamiento de datos (`nifi-standalone.yml`)
 - **Neo4j** — base de datos de grafos (`neo4-standalone.yaml`)
 - **Qdrant** — base de datos vectorial (`qdrant.yaml`)
-- **MongoDB** — (`mongo-soberania-k8s.yaml`)
+- **MongoDB** — (`mongo-k8s.yaml`)
 - **Redis HA** — (`redis-k8s-HA.yaml`)
-- **Oracle** — (`oracle-soberania-k8s.yaml`)
+- **Oracle** — (`oracle-k8s.yaml`)
 
 ## Uso
 
